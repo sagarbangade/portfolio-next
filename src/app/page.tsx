@@ -482,8 +482,11 @@ function Contact() {
               <a href={profile.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 transition hover:text-fg">
                 <GitHubIcon className="size-4" /> github.com/sagarbangade
               </a>
-              <span className="inline-flex items-center gap-2 font-mono text-xs">
-                <MapPin className="size-3.5" /> <LocalTime /> in Bengaluru <AvailabilityHint />
+              <span className="flex items-start gap-2 font-mono text-xs">
+                <MapPin className="mt-0.5 size-3.5 shrink-0" />
+                <span>
+                  <LocalTime /> in Bengaluru <AvailabilityHint />
+                </span>
               </span>
             </div>
           </div>

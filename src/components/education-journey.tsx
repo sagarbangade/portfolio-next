@@ -120,7 +120,7 @@ export function EducationJourney({ items }: { items: Education[] }) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-12">
-      <div ref={panelRef} className="sticky top-[4.75rem] z-10 h-[42vh] min-w-0 self-start sm:h-[50vh] lg:top-24 lg:h-[calc(100vh-8rem)] lg:max-h-[760px]">
+      <div ref={panelRef} className="sticky top-[4.5rem] z-10 h-[30svh] min-h-[200px] min-w-0 self-start sm:top-[4.75rem] sm:h-[50vh] lg:top-24 lg:h-[calc(100vh-8rem)] lg:max-h-[760px]">
         <div className="relative h-full overflow-hidden rounded-3xl border border-line bg-elev shadow-2xl shadow-black/25" data-testid="education-panel">
           {items.map((e, i) => (
             <div
@@ -198,7 +198,7 @@ export function EducationJourney({ items }: { items: Education[] }) {
                 cardRefs.current[i] = el;
               }}
               data-testid={`edu-${e.id}`}
-              className="flex min-h-[64vh] items-center py-6 lg:min-h-[72vh]"
+              className="flex min-h-[56svh] items-center py-4 sm:min-h-[64vh] sm:py-6 lg:min-h-[72vh]"
             >
               <article
                 aria-labelledby={`edu-title-${e.id}`}

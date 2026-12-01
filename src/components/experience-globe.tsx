@@ -632,7 +632,7 @@ export function ExperienceJourney({ steps }: { steps: JourneyStep[] }) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-12">
-      <div ref={panelRef} className="sticky top-[4.75rem] z-10 h-[44vh] self-start sm:h-[50vh] lg:top-24 lg:h-[calc(100vh-8rem)] lg:max-h-[780px]">
+      <div ref={panelRef} className="sticky top-[4.5rem] z-10 h-[30svh] min-h-[200px] self-start sm:top-[4.75rem] sm:h-[50vh] lg:top-24 lg:h-[calc(100vh-8rem)] lg:max-h-[780px]">
         <div className="relative h-full overflow-hidden rounded-3xl border border-line bg-elev shadow-2xl shadow-black/20">
           <div aria-hidden className="bg-grid absolute inset-0 opacity-70" />
           <div aria-hidden className="glow absolute -bottom-1/3 left-1/2 h-2/3 w-[140%] -translate-x-1/2 opacity-60" />
@@ -653,7 +653,7 @@ export function ExperienceJourney({ steps }: { steps: JourneyStep[] }) {
           )}
 
           <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-elev via-elev/70 to-transparent" />
-          <div aria-hidden className="pointer-events-none absolute left-4 top-4 space-y-1 font-mono text-[10px] uppercase tracking-wider text-subtle sm:left-5 sm:top-5 sm:text-[11px]">
+          <div aria-hidden className="pointer-events-none absolute left-4 top-4 hidden space-y-1 font-mono sm:block text-[10px] uppercase tracking-wider text-subtle sm:left-5 sm:top-5 sm:text-[11px]">
             <p>
               Lat <span ref={latRef} className="ml-1 tabular-nums text-fg">--</span>
             </p>
@@ -725,7 +725,7 @@ export function ExperienceJourney({ steps }: { steps: JourneyStep[] }) {
               }}
               data-testid={`exp-${job.id}`}
               data-active={on || undefined}
-              className="flex min-h-[72vh] items-center py-6 lg:min-h-[80vh]"
+              className="flex min-h-[58svh] items-center py-4 sm:min-h-[72vh] sm:py-6 lg:min-h-[80vh]"
             >
               <article
                 aria-labelledby={`job-${job.id}`}

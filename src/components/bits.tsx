@@ -56,11 +56,11 @@ export function CopyEmailButton({ className = "", size = "md" }: { className?: s
       data-testid="copy-email"
       onClick={() => copyEmail(profile.email)}
       className={`group inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface font-mono transition hover:border-accent hover:text-fg ${
-        size === "lg" ? "px-5 py-3 text-sm sm:text-base" : "px-3.5 py-2 text-xs"
+        size === "lg" ? "px-4 py-3 text-[13px] sm:px-5 sm:text-base" : "px-3.5 py-2 text-xs"
       } ${className}`}
       aria-label={copied ? "Email copied" : `Copy email address ${profile.email}`}
     >
-      <span className="truncate">{profile.email}</span>
+      <span className="min-w-0 truncate">{profile.email}</span>
       <span className="grid size-5 shrink-0 place-items-center text-muted group-hover:text-accent">
         {copied ? <Check className="size-4 text-ok" /> : <Copy className="size-4" />}
       </span>
