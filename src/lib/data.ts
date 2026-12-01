@@ -209,19 +209,19 @@ const gh = (repo: string) => `https://github.com/sagarbangade/${repo}`;
 /** Side projects, best first. */
 export const projects: Project[] = [
   {
-    name: "BusinessForge AI Agent",
+    name: "MacToys",
     blurb:
-      "AI lead-generation agent: finds local businesses, audits their web presence (SSL, mobile, SEO, uptime), scores how much they need help and drafts a tailored cold email with Gemini.",
-    stack: ["React 19", "TypeScript", "Gemini", "Tailwind", "Leaflet"],
-    repo: gh("BusinessForge-AI-Agent"),
+      "Open-source, PowerToys-style utility suite for macOS: on-screen OCR, clipboard history, colour picker, screen ruler, QR tools and keep-awake, built as decoupled Swift modules with a phone-scanner companion over WebRTC.",
+    stack: ["Swift", "SwiftUI", "AppKit", "SwiftPM", "WebRTC"],
+    repo: gh("MacToys"),
     year: 2026,
   },
   {
-    name: "Lumina",
+    name: "Ask OLake",
     blurb:
-      "D2C storefront with AI virtual try-on. Catalog, cart, auth and checkout on Firebase, with Gemini rendering products on the shopper.",
-    stack: ["React 19", "Firebase", "Gemini", "Cloudinary", "Zustand"],
-    repo: gh("e-commerce-react-js"),
+      "RAG assistant for the OLake docs: hybrid dense + BM25 search on Qdrant, answers that cite their source pages, multi-model fallback via OpenRouter and prompt-injection guardrails, checked against a 20-question eval set.",
+    stack: ["Next.js", "TypeScript", "Qdrant", "OpenRouter", "RAG"],
+    repo: gh("hackthon-olake"),
     year: 2026,
   },
   {
@@ -238,6 +238,22 @@ export const projects: Project[] = [
       "Practical guide to fine-tuning Qwen2.5-0.5B on an RTX 4050 laptop: VRAM tricks, real benchmarks and a live FastAPI training dashboard.",
     stack: ["Python", "Hugging Face", "FastAPI", "SSE"],
     repo: gh("soup-finetune-guide"),
+    year: 2026,
+  },
+  {
+    name: "BusinessForge AI Agent",
+    blurb:
+      "AI lead-generation agent: finds local businesses, audits their web presence (SSL, mobile, SEO, uptime), scores how much they need help and drafts a tailored cold email with Gemini.",
+    stack: ["React 19", "TypeScript", "Gemini", "Tailwind", "Leaflet"],
+    repo: gh("BusinessForge-AI-Agent"),
+    year: 2026,
+  },
+  {
+    name: "Lumina",
+    blurb:
+      "D2C storefront with AI virtual try-on. Catalog, cart, auth and checkout on Firebase, with Gemini rendering products on the shopper.",
+    stack: ["React 19", "Firebase", "Gemini", "Cloudinary", "Zustand"],
+    repo: gh("e-commerce-react-js"),
     year: 2026,
   },
   {
